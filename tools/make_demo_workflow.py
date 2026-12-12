@@ -2,7 +2,7 @@
 """生成示例工作流（UI 格式），widget 顺序直接取自节点 schema，永远不脱节。
 
 用法：py -3.12 tools/make_demo_workflow.py
-输出：workflows/示例_国风人体彩绘.json
+输出：workflows/example_guofeng_bodypaint.json
 """
 
 import importlib.util
@@ -109,7 +109,7 @@ def build():
 if __name__ == "__main__":
     out_dir = os.path.join(ROOT, "workflows")
     os.makedirs(out_dir, exist_ok=True)
-    out = os.path.join(out_dir, "示例_国风人体彩绘.json")
+    out = os.path.join(out_dir, "example_guofeng_bodypaint.json")
     with open(out, "w", encoding="utf-8") as f:
         json.dump(build(), f, ensure_ascii=False, indent=2)
     print("wrote", out, "widgets:", len(default_widgets()))

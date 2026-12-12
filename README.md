@@ -1,4 +1,4 @@
-﻿# 中国风人体彩绘 · ComfyUI 节点
+# 中国风人体彩绘 · ComfyUI 节点
 
 > 下拉面板式提示词节点：**先定部位，再选图案**。把《国风人体彩绘标签库（含道教元素）》整包做成 ComfyUI 里可点的中文面板，**每个标签都能切「随机」**，直接吐出可接 `CLIPTextEncode` 的正向 / 负向提示词。
 
@@ -22,7 +22,7 @@ ComfyUI/custom_nodes/ComfyUI-GuofengBodyPaint/
 │   ├── panel.js              # 前端扩展：分组面板、预设 chip、实时预览
 │   ├── panel.css             # 国风深色主题（墨底 / 宣纸字 / 朱砂 / 泥金）
 │   └── panel_spec.js         # 由 Python 侧生成的字段 spec（勿手改）
-├── workflows/示例_国风人体彩绘.json
+├── workflows/example_guofeng_bodypaint.json
 ├── tools/
 │   ├── gen_web_spec.py       # 生成 web/panel_spec.js
 │   ├── make_demo_workflow.py # 生成示例工作流（widget 顺序读 schema）
@@ -30,12 +30,12 @@ ComfyUI/custom_nodes/ComfyUI-GuofengBodyPaint/
 │   └── preview.html
 ├── tests/test_builder.py     # 离线测试：14 组断言
 └── docs/
-    ├── 国风人体彩绘标签库.md
+    ├── guofeng_tag_library.md
     └── panel_preview*.png
 ```
 
 放进 `custom_nodes/` 重启 ComfyUI，画布双击搜 **中国风人体彩绘**。
-示例工作流用 `工作流 → 打开` 载入 `workflows/示例_国风人体彩绘.json`。
+示例工作流用 `工作流 → 打开` 载入 `workflows/example_guofeng_bodypaint.json`。
 不想开 ComfyUI 也能看界面：双击 `tools/preview.html`（加 `?random` 看随机态）。
 
 ---
