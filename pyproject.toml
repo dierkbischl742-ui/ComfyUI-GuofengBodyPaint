@@ -12,6 +12,6 @@ keywords = ["comfyui", "prompt", "body painting", "chinese", "taoist", "国风",
 Repository = "https://github.com/dierkbischl742-ui/ComfyUI-GuofengBodyPaint"
 
 [tool.comfy]
-PublisherId = ""
+PublisherId = "xueyin"
 DisplayName = "中国风人体彩绘"
 Icon = ""
